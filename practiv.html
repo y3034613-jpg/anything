@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <style>
+         * {
+        margin: 0px;
+        padding: 0px;
+       }
+       body {
+        font-family: 'Poppins',sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: white;
+       }
+       a {
+        text-decoration: none;
+       }
+       .wrapper {
+        background: white;
+        width: 100%;
+        min-height: 100vh;
+       }
+       .container {
+        margin: 0 auto;
+        width: 100%;
+       }
+       header {
+        padding: 50px;
+        background: black;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+       }
+       header .logo {
+        text-transform: uppercase;
+        color: white;
+        font-weight: 800;
+        font-size: 25px;
+       }
+       header nav {
+         width: 40%;
+       }
+       header nav ul {
+         list-style: none;
+         display: flex;
+         justify-content: space-between;
+       }
+       header nav ul a {
+        color: white;
+       } 
+       header nav ul li.active::after {
+        content: '';
+        display: block;
+        width: 40px;
+        height: 5px;
+        background: white;
+        border-radius: 12px;
+        position: relative;
+        top: 10px;
+        left: -10px;
+       }
+       header nav ul li:not(.active):not(.btn):hover {
+        border-bottom: 2px solid rgb(255,255,255);
+       }
+       header nav ul .btn a {
+        padding: 15px 35px;
+        background: white;
+        border-radius: 5px;
+        color: black;
+        transition: 0.3s;
+       }
+       header nav ul .btn a:hover {
+        background: rgb(139, 139, 139);
+       }
+       .hero {
+        display: flex;
+        gap: 30px;
+        justify-content: space-between;
+        padding: 30px;
+        
+       }
+        .features {
+         display: flex;
+         justify-content: space-between;
+         gap: 20px;
+         padding: 50px;
+        }
+       .content2 {
+        display: flex;
+        justify-content:space-between;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: center;
+       }
+       .text-block {
+        width: 600px;
+       }
+       .text-block h2 {
+        text-transform: uppercase;
+        color: black;
+        font-weight: 600;
+        font-size: 22px;
+        margin-bottom: 15px;
+       }
+        .text-block p {
+        color: black;
+        font-size: 15px;
+        margin-bottom: 30px;
+        line-height: 1.6;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
+       .bon {
+        padding: 15px 30px;
+        background: black;
+        color: white;
+        border-radius: 7px;
+        transition: 0.3s;
+       }
+       .bon:hover {
+        background: rgb(87, 87, 87);
+       }
+       .img-block {
+        margin-left: auto;
+       }
+       .img-block img {
+        width: 550px;
+        object-fit: cover;
+       }
+       .cards {
+        display: flex;
+        justify-content: space-between;
+        gap: 80px;
+        margin: 0 auto;
+        max-width: 1200px;
+       }
+       .cardo {
+        color: black;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
+       footer {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        margin: 0 auto;
+       }
+       .foter {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: black;
+        color: white;
+        padding: 30px;
+         font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
+       .hhh{
+        display: flex;
+        justify-content: center;
+    
+       }
+       .hhh1{
+        gap: 100px;
+       }
+
+      </style>
+    </head>
+    <body>
+        <div class="wrapper">
+            <header class="container">
+            <span class="logo">Privat</span>
+            <nav class="hhh">
+                <ul class="hhh1">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li class="btn"><a href="#">Sign Up</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="hero">
+            <article class="content2">
+              <div class="text-block">
+                 <h2>The best way to protect your privacy</h2>
+                 <p>The best way to protect your privacy is to stay aware of the information you share online and to manage the permissions you give to apps and websites. Using strong passwords, enabling two-factor authentication, and avoiding suspicious links can greatly reduce the risk of unauthorized access to your personal data.</p>
+                 <a href="#" class="bon">Get Started</a>
+              </div>
+              
+              <div class="img-block">
+                 <img src="https://cdn.prod.website-files.com/6082ee0e95eb6459d78fac06/6657aae2c28fae41459cb2f9_641b2a7f1e92836c736d9513_How%2520To%2520Protect%2520Your%2520Privacy%2520Online.png"  alt="" width="450px">
+              </div>
+            </article> 
+        </section>
+
+        <section class="features">
+            <article class=" cards">
+                <div class="cardo">
+                    <h1>Easy to Use</h1>
+                    <p>Simple tools to check your phone privacy Easy, clear features that help you review risks and keep your personal data protected.</p>
+                </div>
+                <div class="cardo">
+                    <h1>Secure</h1>
+                    <p>Safe scanning without personal data All scans run securely on your device, ensuring your personal information is never stored, shared, or sent anywhere.</p>
+                </div>
+                <div class="cardo">
+                    <h1>Fast Scan</h1>
+                    <p>Full device check in seconds Quick, comprehensive scans that help you spot issues fast and keep your phone running safely.</p>
+                </div>
+            </article>
+        </section>
+        </div>
+        <footer class="foter">
+            <p>&copy; 2025 YourCompany. All rights reserved.</p>
+        </footer>
+    </body>
+</html> 
